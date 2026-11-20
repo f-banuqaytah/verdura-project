@@ -155,7 +155,7 @@
     {
       background-image:
     linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
-    url("/Images/flowers_green.jpg");
+    url("Images/flowers_green.jpg");
       
 
     }
@@ -164,21 +164,21 @@
     {
      background-image:
     linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
-    url("/Images/cutting_flowers.jpg");
+    url("Images/cutting_flowers.jpg");
     }
 
     .pic3
     {
       background-image:
     linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
-    url("/Images/poque.jpg");
+    url("Images/poque.jpg");
     }
 
     .pic4
     {
       background-image:
     linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
-    url("/Images/shop.jpg");
+    url("Images/shop.jpg");
     }
 
 .pic1,.pic2,.pic3,.pic4
