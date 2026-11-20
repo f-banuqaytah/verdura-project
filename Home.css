@@ -1,0 +1,312 @@
+
+
+.first_pic_UI
+{
+    background-color: var(--light-orange);
+    width: 100%;
+    height: 750px;
+  position: relative;
+}
+
+.white_shadow
+{
+  position: absolute;
+  top: 500px;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 125px 40px;
+  background-color: rgba(242, 222, 199, 0.78);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+ 
+
+}
+.guy_pic
+{
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+    object-position: center top;
+    border-bottom: 2px solid var(--light-green);
+    display: block;
+}
+
+.button_disover
+{
+  padding: 25px;
+  background-color: var(--dark-orange);
+  border-radius: 40px;
+  border-width: 0;
+  font-family: 'Glacial Indifference';
+  color: var(--light-beige);
+  font-weight: 700;
+  font-size: 20px;
+  margin-left:auto;
+}
+.button_disover:hover
+{
+  background-color: var(--light-blue);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+.ready
+{
+  font-family:'Pinyon Script';
+  color: var(--dark-orange);
+  font-size: 95px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.for_every
+{
+  font-family:'Josefin Sans';
+  color: #84a196;
+  font-size: 20px;
+  font-style: normal;
+   letter-spacing: 3px;
+
+}
+
+.Verdura_Name_First_Page
+{
+  position: absolute;
+  top: 60px;
+  right: 40px;
+  margin-left: auto;
+  margin: 0;
+  font-family: 'Le Jour Serif Brand Name';
+  color: var(--light-beige);
+  font-size: clamp(36px, 8vw, 125px);
+  letter-spacing: 4px;
+
+}
+
+.light_blue_Story
+{
+  background-color: var(--light-blue);
+  h2{
+     text-align: center;
+     color: var(--light-beige);
+     font-size: 40px;
+     font-family: 'Le Jour Serif Brand Name';
+     padding-top: 30px;
+    }
+
+    p
+    {
+     text-align: center;
+     color: var(--light-beige);
+     font-family: 'Glacial Indifference';
+     font-size: 19px;
+     margin-left: 100px;
+     margin-right: 100px;
+     font-style: italic;
+     letter-spacing: 3px;
+     word-spacing: 2px;
+     line-height:1.6 ;
+    
+    }
+
+    img
+    {
+      display: block;
+      margin: 0 auto;
+     
+
+    }
+}
+    .photos
+    {
+      background-color: rgba(225, 187, 162, 0.45);
+      border-radius: 30px;
+      margin-right: 40px;
+      margin-left: 40px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 20px;
+      border: 0.01px solid var(--dark-orange);
+      h3
+      {
+        font-family: 'Pinyon Script';
+        color: var(--light-beige);
+        font-weight: 100;
+        font-size: 40px;
+        margin-top: 200px;
+      }
+      h4
+      {
+        font-family: 'Glacial Indifference';
+        color: var(--dark-orange);
+        font-weight: 100;
+        font-size: 20px;
+      }
+      
+    }
+.center
+{
+  text-align: center;
+}
+    .pic1
+    {
+      background-image:
+    linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
+    url("/Images/flowers_green.jpg");
+      
+
+    }
+
+    .pic2
+    {
+     background-image:
+    linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
+    url("/Images/cutting_flowers.jpg");
+    }
+
+    .pic3
+    {
+      background-image:
+    linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
+    url("/Images/poque.jpg");
+    }
+
+    .pic4
+    {
+      background-image:
+    linear-gradient(to bottom, rgba(107, 109, 67, 0) 45%, rgba(107, 109, 67, 0.65) 100%),
+    url("/Images/shop.jpg");
+    }
+
+.pic1,.pic2,.pic3,.pic4
+{
+  height: 350px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px;
+  transition: all 0.25s ease;
+}
+
+.hever:hover
+{
+  transform:scale(1.03);
+  
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#Guy_Section,
+#Story_Section,
+#Picures_Section {
+  scroll-margin-top: 90px;
+}
+/* ======= End of Fatima Section Codes ======== */
+
+/* ===== 1. شاشات التابلت واللابتوب الصغير (أقل من 992px) ===== */
+@media (max-width: 992px) {
+  .white_shadow {
+    top: auto; /* يلغي التثبيت من الأعلى */
+    bottom: 0; /* يثبت الشريط الشفاف أسفل الصورة */
+    padding: 40px 28px;
+  }
+
+  .ready {
+    font-size: 70px;
+  }
+
+  .light_blue_Story p {
+    margin-left: 36px; /* تقليل الهوامش الجانبية الكبيرة (كانت 100px) */
+    margin-right: 36px;
+    font-size: 17px;
+  }
+
+  .photos {
+    grid-template-columns: repeat(2, 1fr); /* تحويل الـ 4 أعمدة إلى عمودين */
+    margin-left: 24px;
+    margin-right: 24px;
+    padding: 20px;
+  }
+
+  .photos h3 {
+    margin-top: 80px; /* تقليل المسافة العلوية الكبيرة داخل البطاقة */
+  }
+}
+
+/* ===== 2. شاشات الجوال (أقل من 600px) ===== */
+@media (max-width: 600px) {
+  .first_pic_UI,
+  .guy_pic {
+    height: 540px; /* تقليل ارتفاع الصورة الأولى لتناسب طول شاشة الجوال */
+  }
+
+  .Verdura_Name_First_Page {
+    top: 24px;
+    right: 20px;
+    letter-spacing: 2px;
+  }
+
+  .white_shadow {
+    flex-direction: column; /* يضع النصوص فوق والزر تحتها */
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px 20px;
+  }
+
+  .ready {
+    font-size: 52px;
+  }
+
+  .for_every {
+    font-size: 15px;
+    letter-spacing: 2px;
+  }
+
+  .button_disover {
+    margin-left: 0; /* إلغاء الدفع لليمين ليصطف مع الكلام */
+    padding: 14px 22px;
+    font-size: 15px;
+    border-radius: 28px;
+  }
+
+  .button_disover:hover {
+    transform: scale(1.03);
+  }
+
+  .light_blue_Story h2 {
+    font-size: 30px;
+  }
+
+  .light_blue_Story p {
+    margin-left: 18px;
+    margin-right: 18px;
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+
+  .photos {
+    grid-template-columns: 1fr; /* عمود واحد كامل وواضح في الجوال */
+    margin-left: 16px;
+    margin-right: 16px;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .pic1, .pic2, .pic3, .pic4 {
+    height: 280px;
+  }
+
+  .photos h3 {
+    margin-top: 20px;
+    font-size: 34px;
+  }
+}
