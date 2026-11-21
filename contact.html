@@ -9,6 +9,8 @@ rooted in a timeless love for nature, and have turend simple moments
 into beautiful memories, one bloom at a time.">
 <!-- Css File Link -->
  <link rel="stylesheet" href="primary.css">
+ <link rel="stylesheet" href="contactStyle.css">
+
 
 <!-- Css File Link -->
 </head>
@@ -31,6 +33,35 @@ into beautiful memories, one bloom at a time.">
         </nav>
     </section>
 
+    <!-- SECTION 2 : Contact Us -->
+     <main>
+    <!-- القسم الثاني: اتصل بنا -->
+    
+    <section class="contact-page" aria-labelledby="contact-title">
+         <img class="contact-image" src="Images/flowers.png" alt="Bouquet of pink and ivory roses">
+        <div class="contact-content">
+            <h1 id="contact-title">Contact Us</h1>
+            <p>Have a question about flowers or an order?</p>
+
+            <!-- نموذج التواصل -->
+<form class="contact-form">
+    <label for="contact-name">Full Name</label>
+    <input id="contact-name" name="name" type="text" autocomplete="name" required>
+
+    <label for="contact-email">Email Address</label>
+    <input id="contact-email" name="email" type="email" autocomplete="email" required>
+
+    <label for="contact-subject">Subject</label>
+    <input id="contact-subject" name="subject" type="text" required>
+
+    <label for="contact-message">Message</label>
+    <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+    <button type="button">Send Message</button>
+</form>
+        </div>
+    </section>
+</main>
 
 
 
