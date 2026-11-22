@@ -1,0 +1,27 @@
+/* Invoice Page */
+.invoice-page {
+    min-height: 80vh;
+    padding: 40px 5%;
+    background-color: #f8eee9;
+}
+
+.invoice-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.invoice-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    font-style: italic;
+    font-weight: normal;
+    color: #485735;
+    margin: 0;
+}
+
+.invoice-heading p {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #485735;
+    margin-top: 12px;
+}
