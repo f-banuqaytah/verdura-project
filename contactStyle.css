@@ -71,24 +71,28 @@ line-height: 1.1;
 }
 
 /* حجم صورة الورد */
+
 .contact-image {
     display: block;
     border-radius: 20px;
     width: 100%;
     max-width: 420px;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    contain: size;
+
+
+
+ outline: 1px solid var(--dark-green);
+outline-offset: 5px;
 }
 
 .SendButton:hover
 {
      background-color: var(--light-blue);
 }
-/* ترتيب القسم على الجوال */
-@media (max-width: 640px) {
-    .contact-page {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
+
 }
+
 
 
