@@ -73,11 +73,16 @@ line-height: 1.1;
 /* حجم صورة الورد */
 .contact-image {
     display: block;
+    border-radius: 20px;
     width: 100%;
     max-width: 420px;
     height: auto;
 }
 
+.SendButton:hover
+{
+     background-color: var(--light-blue);
+}
 /* ترتيب القسم على الجوال */
 @media (max-width: 640px) {
     .contact-page {
