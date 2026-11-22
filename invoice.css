@@ -1,27 +1,301 @@
-/* Invoice Page */
+/* ===== INVOICE PAGE ===== */
+
 .invoice-page {
-    min-height: 80vh;
-    padding: 40px 5%;
-    background-color: #f8eee9;
+    padding: 12px 3% 16px;
+    background-color: var(--light-beige);
+    color: var(--dark-green);
+    font-family: 'Glacial Indifference';
+    box-sizing: border-box;
 }
 
 .invoice-heading {
     text-align: center;
-    margin-bottom: 35px;
+    margin-bottom: 12px;
 }
 
 .invoice-heading h1 {
-    font-family: Georgia, serif;
-    font-size: 60px;
-    font-style: italic;
+    font-family: 'Le Jour Serif Brand Name';
+    font-size: 42px;
     font-weight: normal;
-    color: #485735;
     margin: 0;
 }
 
 .invoice-heading p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin: 2px 0;
+}
+
+/* ===== TWO COLUMNS ===== */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 14px;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.checkout-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+.checkout-box {
+    background-color: var(--light-beige);
+    border: 1px solid var(--light-green);
+    border-radius: 16px;
+    padding: 13px 17px;
+    box-sizing: border-box;
+}
+
+.checkout-box h2 {
+    font-family: 'Le Jour Serif Brand Name';
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0 0 10px;
+}
+
+/* ===== ORDER SUMMARY ===== */
+
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
     font-size: 14px;
-    letter-spacing: 5px;
+}
+
+.order-table th {
+    background-color: var(--dark-green);
+    color: var(--light-beige);
+    padding: 7px;
+}
+
+.order-table td {
+    padding: 7px 4px;
+    border-bottom: 1px solid var(--light-green);
+    text-align: center;
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+}
+
+.product-info img {
+    width: 57px;
+    height: 57px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.product-info span {
+    font-family: 'Le Jour Serif Brand Name';
+    font-size: 17px;
+}
+
+.order-table input {
+    width: 55px;
+    padding: 5px 2px;
+    border: 1px solid var(--light-green);
+    border-radius: 12px;
+    background: transparent;
+    color: var(--dark-green);
+    font-family: 'Glacial Indifference';
+    font-size: 15px;
+    text-align: center;
+    direction: ltr;
+    box-sizing: border-box;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--light-orange);
+    border-radius: 12px;
+    padding: 9px 15px;
+    margin-top: 9px;
+}
+
+.order-total span {
+    font-family: 'Le Jour Serif Brand Name';
+    font-size: 23px;
+}
+
+.order-total strong {
+    font-size: 20px;
+}
+
+/* ===== DELIVERY DETAILS ===== */
+
+.delivery-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.delivery-fields label,
+.customer-info label {
+    display: block;
+    font-size: 13px;
+    margin: 4px 0;
+}
+
+.delivery-fields input,
+.delivery-fields select,
+.customer-info input,
+.customer-info textarea {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--light-green);
+    border-radius: 9px;
+    background: transparent;
+    color: var(--dark-green);
+    font-family: 'Glacial Indifference';
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.delivery-schedule label:not(:first-child) {
+    margin-top: 8px;
+}
+
+/* ===== CUSTOMER INFORMATION ===== */
+
+.customer-info input {
+    margin-bottom: 8px;
+}
+
+.customer-info textarea {
+    resize: vertical;
+    min-height: 48px;
+}
+
+/* ===== PAYMENT METHOD ===== */
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.payment-options label {
+    padding: 8px 10px;
+    border: 1px solid var(--light-green);
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.payment-options input {
+    accent-color: var(--dark-green);
+    margin-right: 9px;
+}
+
+/* ===== CONFIRM ORDER ===== */
+
+.place-order {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 24px;
+    background-color: var(--dark-green);
+    color: var(--light-beige);
+    font-family: 'Glacial Indifference';
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.place-order:hover {
+    background-color: var(--light-green);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 800px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .invoice-page {
+        padding: 20px 4%;
+    }
+}
+
+@media (max-width: 460px) {
+    .checkout-box {
+        padding: 12px 10px;
+    }
+
+    .delivery-fields {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .product-info {
+        gap: 5px;
+    }
+
+    .product-info img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .product-info span {
+        font-size: 13px;
+    }
+
+    .order-table {
+        font-size: 12px;
+    }
+}
+/* ===== INVOICE ICONS ===== */
+
+.invoice-page .checkout-box h2 i {
+    color: var(--dark-green);
+    font-size: 22px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.invoice-page .place-order i {
+    font-size: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+/* YOUR ORDER TITLE */
+.invoice-page .invoice-heading h1 {
+    font-family: 'Le Jour Serif Brand Name';
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+/* ===== INVOICE COLOR IMPROVEMENTS ===== */
+
+.invoice-page {
+    background-color: #f8eee9;
+}
+
+.invoice-page .checkout-box {
+    background-color: #fff8f1;
+    border-color: var(--light-green);
+}
+
+.invoice-page .invoice-heading h1 {
     color: #485735;
-    margin-top: 12px;
+}
+
+.invoice-page .place-order {
+    background-color: #485735;
+}
+
+.invoice-page .order-total {
+    background-color: #e8c8c0;
 }

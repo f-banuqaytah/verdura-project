@@ -3,62 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Verdura Flowers Shop</title>
-      <link rel="stylesheet" href="primary.css">
-      <link rel="stylesheet" href="invoice.css">
+    <title>Verdura Flowers Shop - Your Order</title>
+    <link rel="stylesheet" href="primary.css">
+    <link rel="stylesheet" href="invoice.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    
+
     <!-- SECTION 1 : Navigation Bar -->
     <section class="head1">
         <nav class="navbar">
             <div class="navid">
-                    <a href="#Guy_Section"><img src="Images/left_logo.svg" class="logo"></a>
-                    <ul>
-                        <li class="navbaritem"><a href="#Guy_Section">HOME</a></li>
-                        <li class="navbaritem"><a href="#Story_Section">OUR STORY</a></li>
-                        <li class="navbaritem"><a href="#">FLOWERS</a></li>
-                        <li class="navbaritem"><a href="#">CONTACT US</a></li>
-                        
-                    </ul>
-
-                </div>
+                <a href="#Guy_Section">
+                    <img src="Images/left_logo.svg" class="logo">
+                </a>
+                <ul>
+                    <li class="navbaritem"><a href="#Guy_Section">HOME</a></li>
+                    <li class="navbaritem"><a href="#Story_Section">OUR STORY</a></li>
+                    <li class="navbaritem"><a href="#">FLOWERS</a></li>
+                    <li class="navbaritem"><a href="#">CONTACT US</a></li>
+                </ul>
+            </div>
         </nav>
     </section>
-<!-- INVOICE PAGE CONTENT -->
-<main class="invoice-page">
 
-    <div class="invoice-heading">
-        <h1>Your Order</h1>
-        <p>✿ FLOWERS • CHECKOUT ✿</p>
-    </div>
+    <!-- INVOICE PAGE CONTENT -->
+    <main class="invoice-page">
 
-</main>
+        <div class="invoice-heading">
+            <h1>Your Order</h1>
+            <p>✿ FLOWERS • CHECKOUT ✿</p>
+        </div>
 
+        <div class="checkout-layout">
 
+            <!-- LEFT COLUMN -->
+            <div class="checkout-column">
 
+                <!-- ORDER SUMMARY -->
+                <section class="checkout-box order-summary">
+                    <h2><i class="fa-solid fa-bag-shopping"></i> Order Summary</h2>
 
+                    <table class="order-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="product-info">
+                                        <img src="Images/Pink Peonies.png" alt="Pink Peonies">
+                                        <span>Pink Peonies</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <input type="number" value="2" min="1" lang="en" dir="ltr">
+                                </td>
+                                <td>150.00 SAR</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-info">
+                                        <img src="Images/White Lily.png" alt="White Lily">
+                                        <span>White Lily</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <input type="number" value="1" min="1" lang="en" dir="ltr">
+                                </td>
+                                <td>120.00 SAR</td>
+                            </tr>
+                        </tbody>
+                    </table>
 
+                    <div class="order-total">
+                        <span>Total</span>
+                        <strong>420.00 SAR</strong>
+                    </div>
+                </section>
 
+                <!-- DELIVERY DETAILS -->
+                <section class="checkout-box delivery-details">
+                    <h2><i class="fa-solid fa-truck"></i> Delivery Details</h2>
 
+                    <div class="delivery-fields">
+                        <div class="delivery-address">
+                            <label for="delivery-address">Delivery Address</label>
+                            <input type="text" id="delivery-address"
+                                   placeholder="Riyadh, Saudi Arabia">
+                        </div>
 
+                        <div class="delivery-schedule">
+                            <label for="delivery-date">Delivery Date</label>
+                            <input type="date" id="delivery-date" lang="en">
 
+                            <label for="delivery-time">Delivery Time</label>
+                            <select id="delivery-time">
+                                <option>9:00 AM - 12:00 PM</option>
+                                <option>12:00 PM - 2:00 PM</option>
+                                <option selected>2:00 PM - 5:00 PM</option>
+                                <option>5:00 PM - 8:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+            </div>
 
+            <!-- RIGHT COLUMN -->
+            <div class="checkout-column">
 
+                <!-- CUSTOMER INFORMATION -->
+                <section class="checkout-box customer-info">
+                   <h2><i class="fa-regular fa-user"></i> Customer Information</h2>
 
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name"
+                           placeholder="Sara Ahmed">
 
+                    <label for="customer-phone">Phone Number</label>
+                    <input type="tel" id="customer-phone"
+                           placeholder="05XXXXXXXX" dir="ltr">
 
+                    <label for="order-notes">Order Notes</label>
+                    <textarea id="order-notes" rows="2"
+                              placeholder="Add a gift message..."></textarea>
+                </section>
 
+                <!-- PAYMENT METHOD -->
+                <section class="checkout-box payment-box">
+                   <h2><i class="fa-regular fa-credit-card"></i> Payment Method</h2>
 
+                    <div class="payment-options">
+                        <label>
+                            <input type="radio" name="payment" checked>
+                            Credit / Debit Card
+                        </label>
 
+                        <label>
+                            <input type="radio" name="payment">
+                            Cash on Delivery
+                        </label>
+                    </div>
+                </section>
 
- 
-    
-         <!-- LAST SECTION: FOOTER -->
-          <footer class="footer">
-            <img class="logo_footer" src="Images/white_logo.png">
-            <h3 class="footer_title">More Than Just Flowers</h3>
-            <h4 class="footer_date">SINCE 1980</h4>
-          </footer>
+                <button type="button" class="place-order">
+                  <i class="fa-solid fa-bag-shopping"></i> CONFIRM ORDER
+                </button>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- LAST SECTION: FOOTER -->
+    <footer class="footer">
+        <img class="logo_footer" src="Images/white_logo.png">
+        <h3 class="footer_title">More Than Just Flowers</h3>
+        <h4 class="footer_date">SINCE 1980</h4>
+    </footer>
+
 </body>
 </html>
