@@ -1,11 +1,17 @@
 /* ===== INVOICE PAGE ===== */
 
 .invoice-page {
-    padding: 12px 3% 16px;
+    padding: 25px 3%;
     background-color: var(--light-beige);
     color: var(--dark-green);
     font-family: 'Glacial Indifference';
     box-sizing: border-box;
+
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .invoice-heading {
@@ -32,6 +38,7 @@
     display: grid;
     grid-template-columns: 1.15fr 1fr;
     gap: 14px;
+    width: 100%;
     max-width: 1350px;
     margin: auto;
 }
@@ -298,4 +305,52 @@
 
 .invoice-page .order-total {
     background-color: #e8c8c0;
+}
+/* ===== RESPONSIVE INVOICE ===== */
+
+.invoice-page .invoice-heading {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.invoice-page .invoice-heading h1 {
+    font-size: clamp(30px, 4vw, 48px);
+}
+
+@media (min-width: 1600px) {
+    .checkout-layout {
+        max-width: 1500px;
+        gap: 20px;
+    }
+
+    .checkout-box {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 800px) {
+    .invoice-page {
+        justify-content: flex-start;
+        padding: 25px 4%;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 460px) {
+    .invoice-page {
+        padding: 20px 3%;
+    }
+
+    .order-table input {
+        width: 40px;
+    }
+
+    .order-table th,
+    .order-table td {
+        padding: 6px 2px;
+    }
 }
