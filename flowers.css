@@ -17,7 +17,7 @@ a{
     display: flex;
     width: 300%;
     height: 100%;
-    animation: slideAnimation 14s infinite ease-in-out;/*اللي يخليه يتحرك*/
+    animation: slideAnimation 8s infinite ease-in-out;/*اللي يخليه يتحرك*/
 }
 
 .slide {
@@ -142,8 +142,8 @@ a{
 
 .card-wrapper{
     background-color: rgba(255, 255, 255, 0.35);
-    padding: 40px;
-    margin: 50px auto;
+    padding: 20px;
+    margin: 30px auto;
     width: 85%;
     border-radius: 25px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.01);
@@ -162,7 +162,7 @@ a{
     flex-wrap: wrap;
     width: 100%;
     justify-content: center;
-    margin: 50px 0;
+    margin: 15px 0;
 }
 .card{
     width: calc(25% - 30px);
@@ -173,7 +173,7 @@ a{
     border-radius: 20px;
     border: none;
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
-    transition: 4s;
+    transition: 0.3s;
     background: white;
 }
 
@@ -208,6 +208,8 @@ a{
     text-align: center;
     font-family: 'Le Jour Serif Brand Name';
     color: var(--dark-green);
+    margin-top: 3px;
+    margin-bottom: 3px;
 }
 
 
@@ -217,6 +219,8 @@ a{
     color: var(--dark-orange);
     text-align: center;
     font-family: 'Josefin Sans';
+    margin-top: 0px;
+    margin-bottom: 10px;
     
 }
 
