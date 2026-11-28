@@ -39,4 +39,4 @@ Crafted with dedication, creativity, and teamwork as part of our university cour
 
 🌐 Live Demo
 Explore the live website here:
-🔗 Visit Verdura
+🔗 Visit (https://f-banuqaytah.github.io/verdura-project/)
