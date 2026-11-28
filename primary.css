@@ -72,6 +72,10 @@
 /* ======= متغيرات الالوان ======== */
 
 /* ======= General Settings ======== */
+html {
+  background-color: var(--dark-green);
+  overflow-x: hidden;
+}
 /* ======= NAV BAR ======== */
 body
 {
