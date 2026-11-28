@@ -92,6 +92,21 @@ outline-offset: 5px;
      background-color: var(--light-blue);
 }
 
+/* ترتيب صورة الورد ونموذج التواصل تحت بعض على الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .contact-page {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        padding: 24px 16px;
+    }
+
+    .contact-image {
+        height: auto;
+        margin-inline: auto;
+        contain: none;
+    }
+}
+
 }
 
 
