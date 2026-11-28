@@ -29,14 +29,21 @@ Every visual detail of Verdura was thoughtfully crafted from scratch to reflect 
 ```text
 Verdura/
 ├── index.html          # Home page
-├── css/                # Stylesheets
-├── fonts/              # Custom font files
-├── images/             # Logo, patterns, and floral imagery
+├── Home.css            # Home stylesheet
+├── flowers.html        # Flowers catalog page
+├── flowers.css         # Flowers stylesheet
+├── invoice.html        # Invoice page
+├── invoice.css         # Invoice stylesheet
+├── contact.html        # Contact page
+├── contactStyle.css    # Contact stylesheet
+├── primary.css         # Main shared stylesheet
+├── Verdura_Fonts/      # Custom font files
+├── Images/             # Logo, patterns, and floral imagery
 └── README.md           # Project documentation
-
+```
 👩‍💻 The Team
 Crafted with dedication, creativity, and teamwork as part of our university coursework.
 
 🌐 Live Demo
 Explore the live website here:
-🔗 Visit (https://f-banuqaytah.github.io/verdura-project/)
+🔗 🔗 **[Visit Verdura](https://f-banuqaytah.github.io/verdura-project/)**
