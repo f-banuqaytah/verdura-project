@@ -199,7 +199,7 @@ border-bottom: 2px solid var(--light-green);
 /* ===== Media Queries for Primary (Navbar & Footer) ===== */
 @media (max-width: 768px) {
   body {
-    padding-top: 115px; /* زيادة المسافة العلوية لأن الهيدر بيصير سطرين في الجوال */
+    padding-top: 95px; /* زيادة المسافة العلوية لأن الهيدر بيصير سطرين في الجوال */
   }
 
   .navid {
